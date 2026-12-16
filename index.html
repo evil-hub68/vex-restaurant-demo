@@ -1,0 +1,690 @@
+<!DOCTYPE html>
+<html lang="pt-PT">
+
+<head>
+    <!-- ESSENTIAL CONFIGURATION -->
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <!-- SEO -->
+    <meta name="description"
+        content="Urban Burger — Hamburgueria urbana. Descubra os nossos hambúrgueres artesanais e viva uma experiência de sabor única.">
+
+    <meta name="theme-color" content="#171717">
+
+    <title>Urban Burger | Hamburgueria</title>
+
+    <!-- GOOGLE FONTS -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link
+        href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700&family=Poppins:wght@400;500;600;700&display=swap"
+        rel="stylesheet">
+
+    <!-- LUCIDE ICONS -->
+    <script src="https://unpkg.com/lucide@0.468.0" defer></script>
+
+    <!-- STYLESHEET -->
+    <link rel="stylesheet" href="assets/css/style.css">
+
+    <!-- JAVASCRIPT -->
+    <script src="assets/js/main.js" defer></script>
+</head>
+
+<body>
+
+    <!-- ACCESSIBILITY -->
+    <a href="#conteudo-principal" class="skip-link">
+        Saltar para o conteúdo
+    </a>
+
+    <!-- =================================
+         HEADER
+    ================================== -->
+
+    <header class="site-header">
+
+        <div class="container header-container">
+
+            <!-- BRAND -->
+            <a href="#inicio" class="brand" aria-label="Urban Burger - Página inicial">
+                <span class="brand-name">URBAN BURGER</span>
+            </a>
+
+            <!-- MAIN NAVIGATION -->
+            <nav class="primary-navigation" id="primary-navigation" aria-label="Navegação principal">
+
+                <ul class="nav-list">
+
+                    <li>
+                        <a href="#inicio" data-i18n="nav.home">
+                            <i data-lucide="house" aria-hidden="true"></i>
+                            <span>Início</span>
+                        </a>
+                    </li>
+
+                    <li>
+                        <a href="#menu" data-i18n="nav.menu">
+                            <i data-lucide="utensils" aria-hidden="true"></i>
+                            <span>Menu</span>
+                        </a>
+                    </li>
+
+                    <li>
+                        <a href="#sobre" data-i18n="nav.about">
+                            <i data-lucide="info" aria-hidden="true"></i>
+                            <span>Sobre</span>
+                        </a>
+                    </li>
+
+                    <li>
+                        <a href="#contactos" data-i18n="nav.contact">
+                            <i data-lucide="map-pin" aria-hidden="true"></i>
+                            <span>Contactos</span>
+                        </a>
+                    </li>
+
+                </ul>
+
+            </nav>
+
+            <!-- HEADER ACTIONS -->
+            <div class="header-actions">
+
+                <!-- LANGUAGE SELECTOR -->
+                <div class="language-selector">
+
+                    <label for="language-select" class="visually-hidden">
+                        Selecionar idioma
+                    </label>
+
+                    <select id="language-select" name="language" aria-label="Selecionar idioma">
+                        <option value="pt-PT" selected>PT</option>
+                        <option value="en">EN</option>
+                        <option value="fr">FR</option>
+                    </select>
+
+                </div>
+
+                <!-- HEADER CTA -->
+                <a href="#contactos" class="btn btn-primary" data-i18n="nav.cta">
+                    <span>Contactar</span>
+                    <i data-lucide="arrow-up-right" aria-hidden="true"></i>
+                </a>
+
+                <!-- MOBILE MENU BUTTON -->
+                <button class="menu-toggle" type="button" aria-label="Abrir menu" aria-expanded="false"
+                    aria-controls="primary-navigation">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </button>
+
+            </div>
+
+        </div>
+
+    </header>
+
+
+    <!-- =================================
+         MAIN CONTENT
+    ================================== -->
+
+    <main id="conteudo-principal">
+
+        <!-- =================================
+             HERO SECTION
+        ================================== -->
+
+        <section id="inicio" class="hero" aria-labelledby="hero-title">
+
+            <!-- HERO IMAGE -->
+            <div class="hero__media">
+
+                <img src="https://images.unsplash.com/photo-1551782450-a2132b4ba21d?auto=format&fit=crop&w=2000&q=85"
+                    alt="Hambúrguer artesanal com queijo e ingredientes frescos" fetchpriority="high" decoding="async">
+
+            </div>
+
+            <!-- HERO OVERLAY -->
+            <div class="hero__overlay" aria-hidden="true"></div>
+
+            <!-- HERO CONTENT -->
+            <div class="container hero__container">
+
+                <div class="hero__content">
+
+                    <!-- EYEBROW -->
+                    <p class="hero__eyebrow" data-i18n="hero.eyebrow">
+                        SABOR URBANO. IDENTIDADE ÚNICA.
+                    </p>
+
+                    <!-- MAIN HEADING -->
+                    <h1 id="hero-title" class="hero__title">
+
+                        <span data-i18n="hero.title.line1">
+                            O sabor da cidade,
+                        </span>
+
+                        <span class="hero__title-highlight" data-i18n="hero.title.line2">
+                            sem limites.
+                        </span>
+
+                    </h1>
+
+                    <!-- DESCRIPTION -->
+                    <p class="hero__description" data-i18n="hero.description">
+                        Hambúrgueres artesanais, ingredientes selecionados
+                        e uma experiência feita para quem aprecia
+                        o verdadeiro sabor.
+                    </p>
+
+                    <!-- HERO ACTIONS -->
+                    <div class="hero__actions">
+
+                        <a href="#menu" class="btn btn-primary" data-i18n="hero.cta.menu">
+                            <span>Explorar menu</span>
+                            <i data-lucide="arrow-right" aria-hidden="true"></i>
+                        </a>
+
+                        <a href="#contactos" class="btn btn-secondary" data-i18n="hero.cta.contact">
+                            <i data-lucide="message-circle" aria-hidden="true"></i>
+                            <span>Falar connosco</span>
+                        </a>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- =================================
+             MENU / CATALOG
+        ================================== -->
+
+        <section id="menu" class="menu-section" aria-labelledby="menu-title">
+
+            <div class="container">
+
+                <!-- SECTION HEADER -->
+                <div class="menu-header">
+
+                    <p class="menu-eyebrow">
+                        O NOSSO SABOR, A TUA ESCOLHA
+                    </p>
+
+                    <h2 id="menu-title" class="menu-title">
+                        Descobre o nosso menu
+                    </h2>
+
+                    <p class="menu-description">
+                        Preparados para surpreender.
+                        Sabores intensos, combinações irresistíveis
+                        e ingredientes cuidadosamente selecionados.
+                    </p>
+
+                </div>
+
+                <!-- MENU GRID -->
+                <div class="menu-grid">
+
+                    <!-- PRODUCT 01 -->
+                    <article class="menu-card">
+
+                        <div class="menu-card__image">
+
+                            <img src="https://images.unsplash.com/photo-1568901346375-23c9450c58cd?auto=format&fit=crop&w=900&q=85"
+                                alt="Hambúrguer clássico com queijo e vegetais" width="900" height="700" loading="lazy"
+                                decoding="async">
+
+                        </div>
+
+                        <div class="menu-card__content">
+
+                            <div class="menu-card__top">
+
+                                <h3 class="menu-card__title">
+                                    Urban Classic
+                                </h3>
+
+                                <span class="menu-card__price">
+                                    9,50 €
+                                </span>
+
+                            </div>
+
+                            <p class="menu-card__description">
+                                Carne suculenta, queijo cheddar,
+                                alface fresca, tomate e molho especial
+                                da casa.
+                            </p>
+
+                            <a href="#contactos" class="menu-card__link" aria-label="Consultar Urban Classic">
+                                <span>Descobrir produto</span>
+                                <i data-lucide="arrow-up-right" aria-hidden="true"></i>
+                            </a>
+
+                        </div>
+
+                    </article>
+
+
+                    <!-- PRODUCT 02 -->
+                    <article class="menu-card">
+
+                        <div class="menu-card__image">
+
+                            <img src="https://images.unsplash.com/photo-1550547660-d9450f859349?auto=format&fit=crop&w=900&q=85"
+                                alt="Hambúrguer artesanal Double Street" width="900" height="700" loading="lazy"
+                                decoding="async">
+
+                        </div>
+
+                        <div class="menu-card__content">
+
+                            <div class="menu-card__top">
+
+                                <h3 class="menu-card__title">
+                                    Double Street
+                                </h3>
+
+                                <span class="menu-card__price">
+                                    12,50 €
+                                </span>
+
+                            </div>
+
+                            <p class="menu-card__description">
+                                Duas camadas de carne grelhada,
+                                queijo cheddar, cebola caramelizada
+                                e molho especial.
+                            </p>
+
+                            <a href="#contactos" class="menu-card__link" aria-label="Consultar Double Street">
+                                <span>Descobrir produto</span>
+                                <i data-lucide="arrow-up-right" aria-hidden="true"></i>
+                            </a>
+
+                        </div>
+
+                    </article>
+
+
+                    <!-- PRODUCT 03 -->
+                    <article class="menu-card">
+
+                        <div class="menu-card__image">
+
+                            <img src="https://images.unsplash.com/photo-1568901346375-23c9450c58cd?auto=format&fit=crop&w=900&q=85"
+                                alt="Hambúrguer artesanal com bacon" width="900" height="700" loading="lazy"
+                                decoding="async">
+
+                        </div>
+
+                        <div class="menu-card__content">
+
+                            <div class="menu-card__top">
+
+                                <h3 class="menu-card__title">
+                                    Smokehouse
+                                </h3>
+
+                                <span class="menu-card__price">
+                                    13,90 €
+                                </span>
+
+                            </div>
+
+                            <p class="menu-card__description">
+                                Carne grelhada, bacon crocante,
+                                queijo, cebola e molho barbecue
+                                de sabor intenso.
+                            </p>
+
+                            <a href="#contactos" class="menu-card__link" aria-label="Consultar Smokehouse">
+                                <span>Descobrir produto</span>
+                                <i data-lucide="arrow-up-right" aria-hidden="true"></i>
+                            </a>
+
+                        </div>
+
+                    </article>
+
+
+                    <!-- PRODUCT 04 -->
+                    <article class="menu-card">
+
+                        <div class="menu-card__image">
+
+                            <img src="https://images.unsplash.com/photo-1606755962773-d324e0a13086?auto=format&fit=crop&w=900&q=85"
+                                alt="Hambúrguer de frango crocante" width="900" height="700" loading="lazy"
+                                decoding="async">
+
+                        </div>
+
+                        <div class="menu-card__content">
+
+                            <div class="menu-card__top">
+
+                                <h3 class="menu-card__title">
+                                    Crispy Chicken
+                                </h3>
+
+                                <span class="menu-card__price">
+                                    10,90 €
+                                </span>
+
+                            </div>
+
+                            <p class="menu-card__description">
+                                Frango crocante, alface, tomate
+                                e molho cremoso num pão
+                                macio e tostado.
+                            </p>
+
+                            <a href="#contactos" class="menu-card__link" aria-label="Consultar Crispy Chicken">
+                                <span>Descobrir produto</span>
+                                <i data-lucide="arrow-up-right" aria-hidden="true"></i>
+                            </a>
+
+                        </div>
+
+                    </article>
+
+                </div>
+
+
+                <!-- MENU FOOTER -->
+                <div class="menu-footer">
+
+                    <p>
+                        Os preços apresentados são meramente demonstrativos.
+                    </p>
+
+                    <a href="#contactos" class="btn btn-primary">
+                        <span>Falar connosco</span>
+                        <i data-lucide="message-circle" aria-hidden="true"></i>
+                    </a>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- =================================
+             ABOUT SECTION
+        ================================== -->
+
+        <section id="sobre" class="about-section" aria-labelledby="about-title">
+
+            <div class="container about-container">
+
+                <!-- IMAGE COLUMN -->
+                <div class="about-visual">
+
+                    <div class="about-image">
+
+                        <img src="https://images.unsplash.com/photo-1555939594-58d7cb561ad1?auto=format&fit=crop&w=1100&q=85"
+                            alt="Hambúrguer artesanal preparado com ingredientes frescos" width="1100" height="1300"
+                            loading="lazy" decoding="async">
+
+                    </div>
+
+                    <div class="about-image-frame" aria-hidden="true"></div>
+
+                    <!-- FLOATING BRAND SEAL -->
+                    <div class="about-stamp">
+                        <i data-lucide="flame" aria-hidden="true"></i>
+                        <span>URBAN</span>
+                        <small>EST. IN FLAVOUR</small>
+                    </div>
+
+                </div>
+
+
+                <!-- CONTENT COLUMN -->
+                <div class="about-content">
+
+                    <p class="about-eyebrow">
+                        <span></span>
+                        A NOSSA IDENTIDADE
+                    </p>
+
+                    <h2 id="about-title" class="about-title">
+                        Mais do que um hambúrguer.
+                        <span>Uma experiência urbana.</span>
+                    </h2>
+
+                    <p class="about-lead">
+                        Acreditamos que um grande hambúrguer começa
+                        muito antes da primeira dentada.
+                    </p>
+
+                    <p class="about-description">
+                        Na Urban Burger, cada detalhe faz parte da experiência:
+                        a seleção dos ingredientes, a combinação dos sabores
+                        e o cuidado em cada preparação. Criámos um conceito
+                        inspirado na energia da cidade, para quem procura
+                        sabor, qualidade e personalidade.
+                    </p>
+
+                    <p class="about-description">
+                        Não seguimos fórmulas sem identidade.
+                        Valorizamos combinações marcantes, apresentação cuidada
+                        e uma experiência que merece ser repetida.
+                    </p>
+
+
+                    <!-- BRAND VALUES -->
+                    <div class="about-values">
+
+                        <div class="about-value">
+
+                            <div class="about-value__icon">
+                                <i data-lucide="beef" aria-hidden="true"></i>
+                            </div>
+
+                            <div>
+                                <h3>Ingredientes selecionados</h3>
+                                <p>Qualidade em cada combinação.</p>
+                            </div>
+
+                        </div>
+
+
+                        <div class="about-value">
+
+                            <div class="about-value__icon">
+                                <i data-lucide="chef-hat" aria-hidden="true"></i>
+                            </div>
+
+                            <div>
+                                <h3>Preparação cuidada</h3>
+                                <p>Atenção ao detalhe em cada pedido.</p>
+                            </div>
+
+                        </div>
+
+
+                        <div class="about-value">
+
+                            <div class="about-value__icon">
+                                <i data-lucide="heart" aria-hidden="true"></i>
+                            </div>
+
+                            <div>
+                                <h3>Paixão pelo sabor</h3>
+                                <p>Uma identidade feita para marcar.</p>
+                            </div>
+
+                        </div>
+
+                    </div>
+
+
+                    <!-- CTA -->
+                    <a href="#menu" class="about-cta">
+                        <span>Descobrir o nosso menu</span>
+                        <i data-lucide="arrow-up-right" aria-hidden="true"></i>
+                    </a>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- =================================
+             CONTACT SECTION
+        ================================== -->
+
+        <section id="contactos" class="contact-section" aria-labelledby="contact-title">
+
+            <div class="container contact-container">
+
+                <div class="contact-heading">
+
+                    <p class="contact-eyebrow">
+                        <span></span>
+                        ESTAMOS À TUA DISPOSIÇÃO
+                    </p>
+
+                    <h2 id="contact-title" class="contact-title">
+                        Vamos conversar?
+                    </h2>
+
+                    <p class="contact-description">
+                        Tens alguma questão ou queres saber mais?
+                        Entra em contacto connosco.
+                    </p>
+
+                </div>
+
+                <div class="contact-grid">
+
+                    <article class="contact-card">
+
+                        <div class="contact-card__icon">
+                            <i data-lucide="map-pin" aria-hidden="true"></i>
+                        </div>
+
+                        <div>
+                            <h3>Localização</h3>
+                            <p>Adicionar endereço do restaurante</p>
+                        </div>
+
+                    </article>
+
+
+                    <article class="contact-card">
+
+                        <div class="contact-card__icon">
+                            <i data-lucide="phone" aria-hidden="true"></i>
+                        </div>
+
+                        <div>
+                            <h3>Telefone</h3>
+                            <p>Adicionar número de contacto</p>
+                        </div>
+
+                    </article>
+
+
+                    <article class="contact-card">
+
+                        <div class="contact-card__icon">
+                            <i data-lucide="clock" aria-hidden="true"></i>
+                        </div>
+
+                        <div>
+                            <h3>Horário</h3>
+                            <p>Adicionar horário de funcionamento</p>
+                        </div>
+
+                    </article>
+
+                </div>
+
+                <div class="contact-cta">
+
+                    <div>
+                        <h3>O próximo hambúrguer pode ser teu.</h3>
+                        <p>Estamos prontos para te receber.</p>
+                    </div>
+
+                    <a href="#menu" class="btn btn-primary">
+                        <span>Explorar menu</span>
+                        <i data-lucide="arrow-right" aria-hidden="true"></i>
+                    </a>
+
+                </div>
+
+            </div>
+
+        </section>
+
+    </main>
+
+
+    <!-- =================================
+         FOOTER
+    ================================== -->
+
+    <footer class="site-footer">
+
+        <div class="container footer-container">
+
+            <div class="footer-main">
+
+                <a href="#inicio" class="footer-brand">
+                    <span>URBAN BURGER</span>
+                    <small>O SABOR DA CIDADE.</small>
+                </a>
+
+                <p class="footer-description">
+                    Sabor urbano, ingredientes selecionados
+                    e uma experiência com identidade própria.
+                </p>
+
+                <nav class="footer-navigation" aria-label="Navegação do rodapé">
+                    <a href="#inicio">Início</a>
+                    <a href="#menu">Menu</a>
+                    <a href="#sobre">Sobre</a>
+                    <a href="#contactos">Contactos</a>
+                </nav>
+
+            </div>
+
+            <div class="footer-bottom">
+
+                <p>
+                    &copy; 2026 Urban Burger.
+                    Todos os direitos reservados.
+                </p>
+
+                <a href="#inicio" class="back-to-top">
+                    <span>Voltar ao topo</span>
+                    <i data-lucide="arrow-up" aria-hidden="true"></i>
+                </a>
+
+                <p class="footer-credit">
+                    Concebido por <strong>VEX Digital Solutions</strong>
+                </p>
+
+            </div>
+
+        </div>
+
+    </footer>
+
+</body>
+
+</html>
